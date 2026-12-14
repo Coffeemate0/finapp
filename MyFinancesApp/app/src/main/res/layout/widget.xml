@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MY BUDGET" android:textColor="#F8F7E2" android:textSize="12sp" android:textStyle="bold"/>
+<TextView android:id="@+id/chip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F8F7E2" android:textSize="11sp" android:textStyle="bold"/></LinearLayout>
+<TextView android:id="@+id/amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="#F8F7E2" android:textSize="30sp" android:textStyle="bold"/>
+<TextView android:id="@+id/sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#B8BBE0" android:textSize="11sp"/>
+<ImageView android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="8dp" android:layout_marginBottom="10dp" android:scaleType="fitXY"/>
+<TextView android:id="@+id/btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/btn_cream" android:gravity="center" android:padding="10dp" android:text="+  Add Expense" android:textColor="#474C80" android:textSize="14sp" android:textStyle="bold"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Recent Expenses" android:textColor="#F8F7E2" android:textSize="12sp" android:textStyle="bold"/>
+<LinearLayout android:id="@+id/r1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/r1t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#F8F7E2" android:textSize="13sp" android:textStyle="bold"/>
+<TextView android:id="@+id/r1s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#B8BBE0" android:textSize="10sp"/></LinearLayout>
+<TextView android:id="@+id/r1a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F0745F" android:textSize="13sp" android:textStyle="bold"/></LinearLayout>
+<LinearLayout android:id="@+id/r2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/r2t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#F8F7E2" android:textSize="13sp" android:textStyle="bold"/>
+<TextView android:id="@+id/r2s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#B8BBE0" android:textSize="10sp"/></LinearLayout>
+<TextView android:id="@+id/r2a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F0745F" android:textSize="13sp" android:textStyle="bold"/></LinearLayout>
+<LinearLayout android:id="@+id/r3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/r3t" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#F8F7E2" android:textSize="13sp" android:textStyle="bold"/>
+<TextView android:id="@+id/r3s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#B8BBE0" android:textSize="10sp"/></LinearLayout>
+<TextView android:id="@+id/r3a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F0745F" android:textSize="13sp" android:textStyle="bold"/></LinearLayout>
+<TextView android:id="@+id/total" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#B8BBE0" android:textSize="11sp"/></LinearLayout>
